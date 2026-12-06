@@ -1,0 +1,8 @@
+CHAVES DE TESTE - FitMind AI (Sprint 3)
+Preencher antes de zipar. NAO subir este arquivo no GitHub.
+
+Provedor: Google Gemini (AI Studio)
+Servicos que usam esta chave: 1 Texto, 2 Visao, 3 Voz (mesma chave)
+GEMINI_API_KEY=COLE_AQUI_A_CHAVE_DE_TESTE
+
+Obs: use chave exclusiva para teste e apague depois da correcao.
