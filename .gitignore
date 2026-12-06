@@ -1,0 +1,8 @@
+# nunca subir chaves de api
+chaves-teste.txt
+*.key
+.env
+node_modules/
+.DS_Store
+tests/shots/
+tests/foto-teste.jpg
