@@ -11,7 +11,7 @@ Assistente web de treino, nutrição e execução de exercícios que integra **3
 
 Curso: Engenharia de Computação – PUC Minas · Disciplina: Fundamentos de IA
 
-**App publicado:** https://sanavia07.github.io/fitmind-ai/ · **Repositório:** https://github.com/sanavia07/fitmind-ai
+**App publicado:** https://luanfr8.github.io/fitmind-ai/ · **Repositório:** https://github.com/luanfr8/fitmind-ai
 
 ---
 
