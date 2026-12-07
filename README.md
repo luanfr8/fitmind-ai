@@ -3,11 +3,11 @@
 Assistente web de treino, nutrição e execução de exercícios que integra **3 serviços de IA de tipos diferentes** (texto, visão e voz) com controles de ética no próprio produto.
 
 **Integrantes**
-- Leonardo de Sanavia
-- Guilherme Augusto
-- Leandro Manini
-- Luan Rodrigues
-- Arthur Fernandes
+- Leonardo de Sanavia ([@Sanavia07](https://github.com/Sanavia07))
+- Guilherme Augusto ([@kwxo](https://github.com/kwxo))
+- Leandro Manini ([@leandromaninimagalhaes](https://github.com/leandromaninimagalhaes))
+- Luan Rodrigues ([@luanfr8](https://github.com/luanfr8))
+- Arthur Fernandes ([@yALPHAy](https://github.com/yALPHAy))
 
 Curso: Engenharia de Computação – PUC Minas · Disciplina: Fundamentos de IA
 
